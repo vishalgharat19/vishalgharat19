@@ -72,12 +72,8 @@ A Python Flask dashboard deployed to Azure App Service through GitHub Actions, u
 
 ## 📊 GitHub Activity
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=vishalgharat19&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics for vishalgharat19" height="180" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vishalgharat19&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most-used programming languages" height="180" />
-</div>
-
-> If either card is temporarily unavailable, the project links and technology overview above remain available.
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vishalgharat19&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vishalgharat19&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
