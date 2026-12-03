@@ -88,8 +88,8 @@ A Python Flask dashboard deployed to Azure App Service through GitHub Actions, u
 ## 🤝 Connect
 
 - GitHub: [@vishalgharat19](https://github.com/vishalgharat19)
-- LinkedIn: Add your LinkedIn profile URL
-- Email: Add your professional contact email
+- LinkedIn: linkedin.com/in/vishal-gharat-a997a7291
+- Email: vishalgharat1920@gmail.com
 
 ---
 
